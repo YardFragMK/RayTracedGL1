@@ -62,8 +62,7 @@ namespace debug
                 return;
             }
 
-            auto str =
-                std::vformat( msg, std::make_format_args( std::forward< Args >( args )... ) );
+            auto str = std::vformat( msg, std::make_format_args( args... ) );
 
             Print( severity, std::string_view( str ) );
         }
